@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <h1>🎓 Projeto Udemy — Sistema Educacional em Java</h1>
-  <p>Simulação de gerenciamento de alunos, professores e cursos com POO</p>
+  <p>Projeto Acadêmico. inspirado na plataforma Udemy para criação de Atributos e metodos, Usamos á Linguagem Java e Conceitos de POO. </p>
 </header>
 
 <section>
@@ -42,7 +42,8 @@ src/
     <li>Construtores múltiplos</li>
     <li>Getters e Setters</li>
     <li>Herança e Polimorfismo</li>
-    <li>Sobrecarga de métodos</li>
+    <li>Sobrecarga de metodos </li>
+    <li>Classes e metodos Abstratos</li>
   </ul>
 </section>
 
